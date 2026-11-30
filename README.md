@@ -27,11 +27,13 @@ scripts/
   threads/        스레드 드라마 쇼츠 대본   (YYYY-MM-DD-NN-제목.md)
   love-and-war/   사랑과 전쟁 60초 대본     (YYYY-MM-DD-NN-회차제목.md) + INDEX.md
 assets/           지피티가 만든 이미지·썸네일·BGM·보이스 샘플 (회차별 하위 폴더)
+  reference/      인물 레퍼런스 시트 (woman/ · man/ — 영상 생성용 7컷씩)
 outputs/          편집본·자막(SRT)·자동화 스크립트·TTS 결과물 (회차별 하위 폴더)
 docs/             대본 템플릿·제작 규칙
 ```
 
 - `assets/{회차슬러그}/` — 예: `assets/2026-12-01-threads-01-월급의-절반/`
+- `assets/reference/{woman|man}/` — 인물 고정용 7컷 시트 (정면·좌우측면·45도·허리·전신 정/배면). 설명은 [`assets/reference/README.md`](assets/reference/README.md)
 - `outputs/{회차슬러그}/` — 예: `outputs/2026-12-01-threads-01-월급의-절반/tts/`, `.../subtitle.srt`
 - 영상 원본(mp4/mov)처럼 큰 파일은 저장소에 커밋하지 말고 **Release 첨부**로 올리고 링크만 남깁니다.
 
