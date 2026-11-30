@@ -1,0 +1,14 @@
+# 대용량 미디어는 Release 첨부로 (저장소에는 올리지 않음)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.aiff
+
+# 작업 부산물
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
+.venv/
