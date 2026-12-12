@@ -12,3 +12,9 @@ node_modules/
 __pycache__/
 *.pyc
 .venv/
+
+# 《태양의 밤》 전용
+# PolyForm Noncommercial 1.0.0 원문은 커밋하지 않는다 (상업 이용 불가 라이선스)
+.claude/skills/style-consistency-upstream/
+# Flow / Muse 생성물
+taeyang-night/google-flow/media/

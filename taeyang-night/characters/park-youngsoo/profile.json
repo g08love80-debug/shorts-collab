@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.1.0",
+  "character_id": "park-youngsoo",
+  "display_name": "박영수 (Park Youngsoo)",
+  "anchor_version": "1.1.0",
+  "created_at": "2026-12-12T12:51:43+09:00",
+  "updated_at": "2026-12-12T12:51:43+09:00",
+  "status": "draft",
+  "wizard_state": "golden_incomplete",
+  "codex_image_model_first": true,
+  "basic_identity": {
+    "gender_or_presentation": "남성 (male)",
+    "age_presentation": "54세",
+    "height": "175cm",
+    "body_type": "다부진 중년 체형, 넓은 어깨",
+    "temperament": "사교적·계산적, 웃는 얼굴 뒤의 책임 회피",
+    "visual_style": "틸 저조도 시네마틱 리얼리즘, 480p 24fps"
+  },
+  "golden_required_types": [
+    "front-closeup",
+    "left-closeup",
+    "right-closeup",
+    "full-body-face-visible"
+  ],
+  "active_golden_refs": {
+    "front-closeup": null,
+    "left-closeup": null,
+    "right-closeup": null,
+    "full-body-face-visible": null
+  },
+  "drift_thresholds": {
+    "minimum_identity_score": 4,
+    "maximum_drift_risk": 2
+  },
+  "authorization_status": "fictional_user_authored_script",
+  "age_policy": {
+    "declared_adult": true,
+    "age_uncertain": false,
+    "minor_safe_mode": true
+  },
+  "version_history": [
+    {
+      "version": "1.1.0",
+      "created_at": "2026-12-12T12:51:43+09:00",
+      "notes": "Initialized guided Codex image character anchor library."
+    }
+  ],
+  "notes": [
+    "《태양의 밤》 1부 (사용자 본인 창작 각본, 2026-12-11) 가상 인물.",
+    "골든 레퍼런스 4종은 아직 없음: 사용자가 스틸을 승인해야 anchor_ready가 된다."
+  ],
+  "script_source": "taeyang-night/script-ep01.md"
+}

@@ -1,0 +1,131 @@
+{
+  "entities": [
+    {
+      "id": "jim",
+      "name": "Jim",
+      "aliases": [
+        "Mr. Jim"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "thin and serious",
+          "quote": "He looked thin and very serious.",
+          "confidence": "stated",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "arrives home late",
+        "gives Della the combs"
+      ],
+      "relationships": [
+        {
+          "name": "Della",
+          "type": "wife",
+          "evidence": "his Della",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "id": "della",
+      "name": "Della",
+      "aliases": [
+        "Mrs. James Dillingham Young"
+      ],
+      "roles": [
+        "protagonist"
+      ],
+      "appearance": [
+        {
+          "trait": "long brown hair",
+          "quote": "Della's beautiful hair fell about her, rippling and shining.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "brilliant sparkling eyes",
+          "quote": "her eyes were shining brilliantly",
+          "confidence": "stated",
+          "chunk": "c002"
+        }
+      ],
+      "actions": [
+        "counts the pennies",
+        "sells her hair"
+      ],
+      "relationships": [],
+      "chunks": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "id": "jim-young",
+      "name": "Jim Young",
+      "aliases": [],
+      "roles": [
+        "minor"
+      ],
+      "appearance": [],
+      "actions": [
+        "named on the door plaque"
+      ],
+      "relationships": [],
+      "chunks": [
+        "c003"
+      ]
+    },
+    {
+      "id": "madame-sofronie",
+      "name": "Madame Sofronie",
+      "aliases": [],
+      "roles": [
+        "minor"
+      ],
+      "appearance": [
+        {
+          "trait": "large and chilly presence",
+          "quote": "large, too white, chilly, hardly looked the Sofronie",
+          "confidence": "stated",
+          "chunk": "c003"
+        }
+      ],
+      "actions": [
+        "buys Della's hair"
+      ],
+      "relationships": [],
+      "chunks": [
+        "c003"
+      ]
+    }
+  ],
+  "ambiguities": [
+    {
+      "a": "jim",
+      "b": "jim-young",
+      "reason": "name-containment"
+    }
+  ],
+  "settings": [
+    {
+      "name": "The flat",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "a shabby furnished flat",
+          "quote": "a furnished flat at $8 per week",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    }
+  ]
+}

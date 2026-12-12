@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "title": "The Gift of the Magi",
+    "author": "O. Henry",
+    "source": "fixtures/the-gift-of-the-magi.txt",
+    "generated": "2026-08-10T12:00:00Z",
+    "skillVersion": "1.0.0",
+    "stylePreset": "european-photoreal",
+    "chunks": 1,
+    "world": {
+      "era": "New York City, 1905",
+      "place": "a modest furnished flat let at eight dollars a week and the shopping streets nearby",
+      "palette": "muted, worn browns and greys with a little lamplit warmth",
+      "lighting": "low grey winter daylight through one window, warm lamplight after dark",
+      "styleAnchor": "photorealistic period drama, restrained and intimate"
+    }
+  },
+  "settings": [
+    {
+      "id": "the-flat",
+      "kind": "location",
+      "name": "The Youngs' flat",
+      "description": {
+        "stated": [
+          {
+            "trait": "an eight-dollar-a-week furnished flat, shabby and poor",
+            "quote": "a furnished flat at $8 per week",
+            "chunk": 1
+          }
+        ],
+        "inferred": [
+          {
+            "trait": "cramped, few furnishings, a single window and a pier glass",
+            "reasoning": "the story mentions the shabby couch and the between-windows pier glass and nothing more, implying a small sparse room"
+          }
+        ]
+      },
+      "prompts": {
+        "image": "A small shabby 1900s furnished flat, worn couch, a narrow pier glass between two windows, grey winter light, muted browns, photorealistic period drama <S&S>",
+        "seedance": {
+          "subject": "a small, shabby furnished flat of 1905",
+          "action": "the empty room holds still as grey light shifts across the worn couch",
+          "scene": "a low-rent New York flat on a winter afternoon, 1905",
+          "style": "photorealistic period drama, restrained and intimate, muted palette",
+          "camera": "slow establishing pan across the room",
+          "sound": "a ticking clock, muffled street noise below"
+        }
+      }
+    },
+    {
+      "id": "the-fob-chain",
+      "kind": "prop",
+      "name": "The platinum fob chain",
+      "description": {
+        "stated": [
+          {
+            "trait": "a simple platinum watch chain, plain and quietly valuable",
+            "quote": "a platinum fob chain simple and chaste in design",
+            "chunk": 1
+          }
+        ],
+        "inferred": []
+      },
+      "prompts": {
+        "image": "A simple platinum pocket-watch fob chain, plain and chaste in design, on a dark cloth, close product shot, muted palette, photorealistic",
+        "seedance": {
+          "subject": "a plain platinum pocket-watch fob chain",
+          "action": "the chain turns slowly, catching a little lamplight",
+          "scene": "on dark velvet in a jeweller's tray, 1905",
+          "style": "photorealistic period drama, muted palette",
+          "camera": "static macro insert shot",
+          "sound": "faint metallic chime, quiet room tone"
+        }
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "della",
+      "name": "Della",
+      "aliases": ["Mrs. James Dillingham Young"],
+      "role": "protagonist",
+      "firstAppearance": {
+        "chunk": 1,
+        "quote": "Three times Della counted it."
+      },
+      "appearance": {
+        "stated": [
+          {
+            "trait": "knee-length brown hair",
+            "quote": "hair fell about her rippling and shining like a cascade of brown waters",
+            "chunk": 1
+          },
+          {
+            "trait": "brilliant shining eyes",
+            "quote": "eyes were shining brilliantly",
+            "chunk": 1
+          }
+        ],
+        "inferred": [
+          {
+            "trait": "slight frame",
+            "reasoning": "she weighs household pennies and wears an old brown jacket; the story frames her as small against the winter"
+          }
+        ]
+      },
+      "age": { "value": "early twenties", "basis": "inferred" },
+      "personality": ["devoted", "impulsive", "proud of her hair"],
+      "arc": "Sells her one treasure to buy a gift for Jim, then learns his gift makes hers useless. Ends the story counted among the wise givers. <A&A>",
+      "relationships": [
+        { "characterId": "jim", "type": "husband", "evidence": "her Jim <E&E>" }
+      ],
+      "voice": {
+        "register": "warm, informal",
+        "pace": "quick, bursts of feeling",
+        "quirks": ["prayerful asides", "sudden swings from tears to smiles"],
+        "sampleLines": ["Give it to me quick", "Jim & I said <\"quick\">"]
+      },
+      "prompts": {
+        "portrait": "Head-and-shoulders portrait of a young woman in her early twenties, knee-length brown hair worn up, brilliant shining eyes, plain 1900s shirtwaist, warm interior light, photorealistic, European features <P&P>",
+        "seedance": {
+          "subject": "a young woman in her early twenties with knee-length brown hair and shining eyes, plain 1900s dress",
+          "action": "she lets down her hair before a pier glass, then turns away with sudden resolve",
+          "scene": "a dim furnished flat, winter light through a single window, New York 1905",
+          "style": "photorealistic period drama, muted palette",
+          "camera": "slow push-in from medium shot to close-up",
+          "sound": "quiet room tone, a distant street below, a single held breath"
+        }
+      }
+    },
+    {
+      "id": "jim",
+      "name": "Jim",
+      "aliases": ["James Dillingham Young"],
+      "role": "protagonist",
+      "firstAppearance": {
+        "chunk": 1,
+        "quote": "Jim was never late."
+      },
+      "appearance": {
+        "stated": [
+          {
+            "trait": "thin and serious",
+            "quote": "He looked thin and very serious.",
+            "chunk": 1
+          }
+        ],
+        "inferred": [
+          {
+            "trait": "worn overcoat",
+            "reasoning": "the story says he needed a new overcoat and was without gloves"
+          }
+        ]
+      },
+      "age": { "value": "twenty-two", "basis": "stated" },
+      "personality": ["quiet", "steady", "self-sacrificing"],
+      "arc": "Sells his watch to buy combs for Della's hair and meets her sacrifice with calm tenderness.",
+      "relationships": [
+        { "characterId": "della", "type": "wife", "evidence": "his Della" }
+      ],
+      "voice": {
+        "register": "low, level",
+        "pace": "unhurried",
+        "quirks": ["understates strong feeling"],
+        "sampleLines": ["Let's put our Christmas presents away and keep 'em a while."]
+      },
+      "prompts": {
+        "portrait": "Head-and-shoulders portrait of a thin, serious young man of twenty-two, tired eyes, worn overcoat, 1900s New York interior, photorealistic, European features",
+        "seedance": {
+          "subject": "a thin, serious young man of twenty-two in a worn overcoat",
+          "action": "he stops inside the door, motionless, eyes fixed on the woman by the stove",
+          "scene": "the doorway of a modest flat on a winter evening, 1905",
+          "style": "photorealistic period drama, muted palette",
+          "camera": "static medium shot, shallow depth of field",
+          "sound": "a door clicking shut, muffled city murmur, silence between two people"
+        }
+      }
+    }
+  ]
+}

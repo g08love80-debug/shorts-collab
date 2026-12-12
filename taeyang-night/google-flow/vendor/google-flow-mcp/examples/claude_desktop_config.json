@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "google-flow": {
+      "command": "/Users/YOU/.local/bin/uvx",
+      "args": ["--from", "git+https://github.com/abdureda1999-ai/google-flow-mcp", "google-flow-mcp"]
+    }
+  }
+}

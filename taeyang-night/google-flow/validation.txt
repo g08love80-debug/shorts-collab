@@ -1,0 +1,22 @@
+# Google Flow 스크립트 검증 로그 (2026-12-12 12:59 KST)
+# validator: .claude/skills/google-flow-scripting/scripts/validate.py (v1.6.0)
+
+$ python3 .claude/skills/google-flow-scripting/scripts/validate.py taeyang-night/google-flow/S01-flow-script.md --segment-length 8 --beat-mode coverage --surface flow --model veo-3.1 --mode references-to-video
+
+Flow Script Validator 1.6.0
+settings: segment_length=8, beat_mode=coverage, surface=flow, model=veo-3.1, mode=references-to-video, require_audio=True
+
+taeyang-night/google-flow/S01-flow-script.md
+  Backward references............... PASS
+  Text-bleed tokens................. PASS
+  Em dashes......................... PASS
+  Text policy....................... PASS
+  Reference handles................. PASS
+  Storyboard contract............... PASS
+  Unsupported specifications........ PASS
+  Model duration.................... PASS
+  Veo prompt length estimate........ PASS
+  Beat timeline..................... PASS
+  Audio direction................... PASS
+
+VERDICT: enabled mechanical checks passed.

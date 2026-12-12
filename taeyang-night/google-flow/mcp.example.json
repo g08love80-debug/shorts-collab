@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "google-flow": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/abdureda1999-ai/google-flow-mcp",
+        "google-flow-mcp"
+      ],
+      "env": {
+        "FLOW_MEDIA_DIR": "./taeyang-night/google-flow/media"
+      }
+    }
+  }
+}

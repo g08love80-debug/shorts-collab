@@ -1,0 +1,27 @@
+{
+  "chunkId": "c003",
+  "characters": [
+    {
+      "name": "Jim Young",
+      "aliases": [],
+      "role": "minor",
+      "appearance": [],
+      "actions": ["named on the door plaque"],
+      "relationships": []
+    },
+    {
+      "name": "Madame Sofronie",
+      "aliases": [],
+      "role": "minor",
+      "appearance": [
+        {
+          "trait": "large and chilly presence",
+          "quote": "large, too white, chilly, hardly looked the Sofronie",
+          "confidence": "stated"
+        }
+      ],
+      "actions": ["buys Della's hair"],
+      "relationships": []
+    }
+  ]
+}

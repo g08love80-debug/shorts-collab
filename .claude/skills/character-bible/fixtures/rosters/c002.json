@@ -1,0 +1,33 @@
+{
+  "chunkId": "c002",
+  "characters": [
+    {
+      "name": "Jim",
+      "aliases": [],
+      "role": "major",
+      "appearance": [
+        {
+          "trait": "thin and serious",
+          "quote": "He looked thin and very serious.",
+          "confidence": "stated"
+        }
+      ],
+      "actions": ["gives Della the combs"],
+      "relationships": []
+    },
+    {
+      "name": "Mrs. James Dillingham Young",
+      "aliases": ["Della"],
+      "role": "protagonist",
+      "appearance": [
+        {
+          "trait": "brilliant sparkling eyes",
+          "quote": "her eyes were shining brilliantly",
+          "confidence": "stated"
+        }
+      ],
+      "actions": ["sells her hair"],
+      "relationships": []
+    }
+  ]
+}

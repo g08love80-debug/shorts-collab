@@ -1,0 +1,627 @@
+{
+  "entities": [
+    {
+      "id": "unnamed-1",
+      "name": "정유환",
+      "aliases": [
+        "유환"
+      ],
+      "roles": [
+        "protagonist"
+      ],
+      "appearance": [
+        {
+          "trait": "27세 남성 개발자",
+          "quote": "정유환(27, 개발자)",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "검정 수트 차림(장례식장)",
+          "quote": "검정 수트를 입은 유환이 영정 앞에 서 있다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "휴대폰을 받기 전 손끝이 떨리는 마른 손",
+          "quote": "유환이 받기 버튼 위에서 손끝을 떨다 전화를 받는다.",
+          "confidence": "inferred",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "다크웹 게시글을 스크롤하다 누나의 사망 소식을 전화로 듣는다",
+        "장례식장에서 누나의 반려견 태양을 넘겨받는다",
+        "익명 계정 '잔상'의 메시지를 따라 체육센터로 향한다"
+      ],
+      "relationships": [
+        {
+          "name": "정보라",
+          "type": "누나(형제)",
+          "evidence": "보라가... 누나가 죽었어",
+          "chunk": "c001"
+        },
+        {
+          "name": "태양(비숑)",
+          "type": "보호자(누나가 맡긴 반려견)",
+          "evidence": "언니가 얘를 정말 아꼈어요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "이루나",
+          "type": "동행·조력자",
+          "evidence": "들어가지 마요. 손대면 안 돼요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-2",
+      "name": "태양(사람)",
+      "aliases": [
+        "태양"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "27세 남자",
+          "quote": "보라의 남색 셔츠를 두른 27세 남자(태양)가 서 있다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "검은 셔츠와 검은 반바지",
+          "quote": "검은 셔츠와 반바지를 입은 태양이 소리 없이 유환의 등 뒤로 이동해 서 있다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "2.6cm 금속 원형 목걸이(꼬임끈)와 갈색 미니 백팩",
+          "quote": "2.6cm 금속 원형 목걸이(꼬임끈)를 조립해 태양이 멘 갈색 미니 백팩과 함께 준비한다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "12cm 검은 빗을 오른 앞주머니에 넣고 다님",
+          "quote": "태양은 보라의 서랍에서 12cm 검은 빗을 꺼내 머리를 빗고 앞주머니에 넣는다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "무표정, 감정을 얼굴에 쓰지 않음",
+          "quote": "무표정하게 훑어보며",
+          "confidence": "inferred",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "방문 앞에서 처음 사람 형태로 나타난다",
+        "박영수를 따라가 점퍼 전달 장면을 촬영하고 출구를 막아선다",
+        "목걸이 버튼으로 비숑으로 돌아가 복도를 감시한다"
+      ],
+      "relationships": [
+        {
+          "name": "정보라",
+          "type": "주인(반려인)",
+          "evidence": "짐을 쌌어. 날 안고 '당분간 유환이한테 가 있어'라고 했지.",
+          "chunk": "c001"
+        },
+        {
+          "name": "정유환",
+          "type": "보호 대상",
+          "evidence": "네가 방에 가둔 놈.",
+          "chunk": "c001"
+        },
+        {
+          "name": "이루나",
+          "type": "경계에서 경쟁 상대로",
+          "evidence": "다음엔 출발선에서 붙어.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-3",
+      "name": "태양(비숑)",
+      "aliases": [
+        "비숑 '태양'",
+        "흰 비숑"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "비숑 프리제 견종의 흰 반려견",
+          "quote": "발치 이동장 안의 비숑 '태양'이 소리 없이 영정을 똑바로 바라본다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "작은 몸에 큰 갈색 미니 백팩을 멘 모습",
+          "quote": "작은 몸에 커다란 갈색 백팩을 멘 흰 비숑.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "보라의 남색 셔츠 위에 웅크리는 습관",
+          "quote": "보라의 남색 셔츠 위에 웅크린 비숑 태양.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "가방 고정끈에 흰 비숑 털이 묻어 있음",
+          "quote": "태양의 백팩 고정끈에 붙은 흰 비숑 털 한 올",
+          "confidence": "stated",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "영정 앞에서 소리 없이 사진을 응시한다",
+        "특정 주파수를 들으면 사람 형태로 발현된다",
+        "복도에서 센터장을 미행하고 비숑으로 돌아온다"
+      ],
+      "relationships": [
+        {
+          "name": "정보라",
+          "type": "반려인",
+          "evidence": "언니가 얘를 정말 아꼈어요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "정유환",
+          "type": "맡겨진 보호자",
+          "evidence": "태양이라고 하더라고요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "이루나",
+          "type": "낯섦과 경계",
+          "evidence": "강아지 이름이랑 똑같네요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-4",
+      "name": "이루나",
+      "aliases": [
+        "루나"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "25세 육상선수",
+          "quote": "이루나(25, 육상선수)",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "머리핀을 착용",
+          "quote": "머리핀을 살짝 만지며",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "전력 질주 뒤에도 자세가 무너지지 않는 선수 체형",
+          "quote": "전력 질주 후 숨을 고르는 루나.",
+          "confidence": "inferred",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "장례식장에서 유환에게 먼저 말을 건다",
+        "CCTV에서 민재의 보행 이상을 지적한다",
+        "박영수 도주를 전속력으로 추격하고 태양의 속도를 인정한다"
+      ],
+      "relationships": [
+        {
+          "name": "정보라",
+          "type": "함께 뛰던 동료",
+          "evidence": "저 루나예요. 보라 언니랑 같이 뛰던.",
+          "chunk": "c001"
+        },
+        {
+          "name": "정유환",
+          "type": "동행·조력자",
+          "evidence": "들어가지 마요. 손대면 안 돼요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "태양(사람)",
+          "type": "경계에서 라이벌로",
+          "evidence": "어떻게 나보다 먼저 왔어?",
+          "chunk": "c001"
+        },
+        {
+          "name": "구민재",
+          "type": "피해자의 부상 상태를 알고 있음",
+          "evidence": "민재 씨, 며칠 전 발목 다쳐서 계단도 겨우 내려가요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-5",
+      "name": "정보라",
+      "aliases": [
+        "보라",
+        "보라 언니"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "30세, 유환의 누나, 영정 사진으로 등장",
+          "quote": "정보라(30, 유환의 누나 · 영정)",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "남색 셔츠를 남긴 사람",
+          "quote": "보라의 남색 셔츠 위에 웅크린 비숑 태양.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "동생 유환과 닮은 눈매",
+          "quote": "보라가... 누나가 죽었어.",
+          "confidence": "inferred",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "1부 시작 전에 사망해 영정으로만 남는다",
+        "죽기 전 태양을 유환에게 보낸다"
+      ],
+      "relationships": [
+        {
+          "name": "정유환",
+          "type": "동생",
+          "evidence": "보라가... 누나가 죽었어.",
+          "chunk": "c001"
+        },
+        {
+          "name": "태양(비숑)",
+          "type": "반려인",
+          "evidence": "언니가 얘를 정말 아꼈어요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-6",
+      "name": "구민재",
+      "aliases": [
+        "민재"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "56세 체육센터 직원",
+          "quote": "구민재(56, 체육센터 직원)",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "오른발을 디디지 못하는 부상 상태",
+          "quote": "민재는 오른발을 들고 한 발로 버틴다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "평소 빨간 점퍼를 입었고 시신에는 검정 긴팔 티",
+          "quote": "평소 입던 빨간 점퍼가 사라지고 검정 긴팔 티 차림이다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "보라가 찾던 원본 영상을 보관하고 있다가 문자로 유환을 부른다",
+        "장비실에서 숨진 채 발견된다"
+      ],
+      "relationships": [
+        {
+          "name": "정보라",
+          "type": "원본을 넘겨주려던 상대",
+          "evidence": "보라 씨가 찾던 원본이 있어요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "박영수",
+          "type": "상사, 사망 전 다툼",
+          "evidence": "민재는 아까 나갔는데. 내가 분명히 나가는 거 봤어요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "이루나",
+          "type": "부상을 알고 지켜보던 동료",
+          "evidence": "민재 씨, 며칠 전 발목 다쳐서 계단도 겨우 내려가요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-7",
+      "name": "박영수",
+      "aliases": [
+        "센터장"
+      ],
+      "roles": [
+        "antagonist"
+      ],
+      "appearance": [
+        {
+          "trait": "54세 체육센터장",
+          "quote": "박영수(54, 체육센터장)",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "금반지를 낀 손",
+          "quote": "박영수의 금반지 낀 손을 보며",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "웃는 얼굴로 말하지만 시선은 사람의 손과 출구를 먼저 보는 인상",
+          "quote": "보세요. 민재가 살아서 나갔다니까요. 저는 그 전에 퇴근했고요.",
+          "confidence": "inferred",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "CCTV를 근거로 민재가 살아서 나갔다고 주장한다",
+        "정리실에서 진짜 빨간 점퍼를 꺼내 모자 쓴 남자에게 건넨다",
+        "도주를 시도하다 체포되고 누나의 죽음은 부인한다"
+      ],
+      "relationships": [
+        {
+          "name": "구민재",
+          "type": "상사·가해자",
+          "evidence": "민재 씨는 보라 씨가 죽은 날 영상이 외부로 넘어간 걸 알고 센터장과 다퉜어요.",
+          "chunk": "c001"
+        },
+        {
+          "name": "강현",
+          "type": "수사 대상",
+          "evidence": "그 시각 영상 보여주세요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    },
+    {
+      "id": "unnamed-8",
+      "name": "강현",
+      "aliases": [
+        "형사 강현"
+      ],
+      "roles": [
+        "major"
+      ],
+      "appearance": [
+        {
+          "trait": "44세 형사",
+          "quote": "강현(44, 형사)",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "증거 봉투에 점퍼를 담는 라텍스 장갑 차림",
+          "quote": "강현이 떨어진 진짜 빨간 점퍼(소매 흰 페인트 얼룩)를 증거 봉투에 담는다.",
+          "confidence": "stated",
+          "chunk": "c001"
+        },
+        {
+          "trait": "감정을 앞세우지 않고 시각과 기록으로 말하는 태도",
+          "quote": "민재는 9시 12분 들어갔고, 센터장 카드가 9시 16분에 찍혔어요.",
+          "confidence": "inferred",
+          "chunk": "c001"
+        }
+      ],
+      "actions": [
+        "CCTV와 출입 카드 기록으로 시각을 특정한다",
+        "진짜 점퍼를 증거로 확보하고 박영수를 체포한다",
+        "누나의 죽음에 대해서는 연결 증거가 없다고 밝힌다"
+      ],
+      "relationships": [
+        {
+          "name": "박영수",
+          "type": "체포·수사",
+          "evidence": "강현이 수갑을 채운다.",
+          "chunk": "c001"
+        },
+        {
+          "name": "정유환",
+          "type": "수사 협조자",
+          "evidence": "연결할 증거는 아직 없습니다.",
+          "chunk": "c001"
+        },
+        {
+          "name": "이루나",
+          "type": "관찰 진술의 제공자",
+          "evidence": "저거 민재 씨 아니에요.",
+          "chunk": "c001"
+        }
+      ],
+      "chunks": [
+        "c001"
+      ]
+    }
+  ],
+  "ambiguities": [],
+  "settings": [
+    {
+      "name": "유환의 작업실",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "모니터 3대의 빛만 켜진 어두운 방",
+          "quote": "모니터 3대 불빛만 켜진 어두운 작업실.",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "장례식장 조문실",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "영정 앞에 선 조문객과 이동장이 놓인 방",
+          "quote": "검정 수트를 입은 유환이 영정 앞에 서 있다.",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "유환의 집 거실",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "사건 시간표를 정리한 화이트보드가 있는 거실",
+          "quote": "거실 화이트보드에 사건 시간표를 정리하는 유환.",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "체육센터 실내 육상 트랙",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "유리창 너머 관리실이 보이는 실내 트랙",
+          "quote": "체육센터 실내 육상 트랙",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "체육센터 장비실",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "선반과 빈 옷걸이가 있는, 불빛이 새어 나오는 방",
+          "quote": "선반 옆 바닥에 쓰러져 숨진 구민재.",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "관리실",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "CCTV 모니터를 재생하는 관리 공간",
+          "quote": "형사 강현의 지시로 박영수가 CCTV를 튼다.",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "별관 주차장",
+      "kind": "location",
+      "description": [
+        {
+          "trait": "젖은 기둥과 대기 중인 승합차가 있는 밤 주차장",
+          "quote": "젖은 주차장 기둥 뒤",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "금속 원형 목걸이",
+      "kind": "prop",
+      "description": [
+        {
+          "trait": "2.6cm 크기의 꼬임끈 목걸이, 누르면 변신한다",
+          "quote": "2.6cm 금속 원형 목걸이(꼬임끈)를 조립해",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "갈색 미니 백팩",
+      "kind": "prop",
+      "description": [
+        {
+          "trait": "비숑과 사람 형태 모두가 메는 작은 가방",
+          "quote": "태양이 멘 갈색 미니 백팩",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "검은 빗",
+      "kind": "prop",
+      "description": [
+        {
+          "trait": "12cm 무광 검은 빗, 정보라의 유품",
+          "quote": "12cm 검은 빗을 꺼내 머리를 빗고 앞주머니에 넣는다.",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "빨간 점퍼",
+      "kind": "prop",
+      "description": [
+        {
+          "trait": "오른 소매 끝에 흰 페인트 얼룩이 있는 진짜 점퍼",
+          "quote": "소매 끝 흰 페인트 얼룩이 있는 진짜 점퍼",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    },
+    {
+      "name": "새빛쉼터 승합차",
+      "kind": "prop",
+      "description": [
+        {
+          "trait": "파란 로고가 붙은 흰 승합차",
+          "quote": "파란 로고 '새빛쉼터'",
+          "confidence": "stated"
+        }
+      ],
+      "chunk": "c001"
+    }
+  ]
+}

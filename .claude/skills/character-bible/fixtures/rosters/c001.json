@@ -1,0 +1,44 @@
+{
+  "chunkId": "c001",
+  "characters": [
+    {
+      "name": "Mr. Jim",
+      "aliases": [],
+      "role": "major",
+      "appearance": [
+        {
+          "trait": "thin and serious",
+          "quote": "He looked thin and very serious.",
+          "confidence": "stated"
+        }
+      ],
+      "actions": ["arrives home late"],
+      "relationships": [
+        { "name": "Della", "type": "wife", "evidence": "his Della" }
+      ]
+    },
+    {
+      "name": "Della",
+      "aliases": [],
+      "role": "protagonist",
+      "appearance": [
+        {
+          "trait": "long brown hair",
+          "quote": "Della's beautiful hair fell about her, rippling and shining.",
+          "confidence": "stated"
+        }
+      ],
+      "actions": ["counts the pennies"],
+      "relationships": []
+    }
+  ],
+  "settings": [
+    {
+      "name": "The flat",
+      "kind": "location",
+      "description": [
+        { "trait": "a shabby furnished flat", "quote": "a furnished flat at $8 per week", "confidence": "stated" }
+      ]
+    }
+  ]
+}

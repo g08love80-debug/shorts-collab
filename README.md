@@ -94,7 +94,26 @@ docs/             대본 템플릿·제작 규칙
 | 09:00~ | — | 이슈 확인, TTS·컷·자막·썸네일 제작 → PR |
 | 저녁 | PR 검토·머지 → 수민 님께 편집본 링크 보고 | 코멘트로 완료 보고 |
 
-## 7. 진행 현황
+## 7. 《태양의 밤》 제작 폴더 (`taeyang-night/`)
+
+15분 드라마 《태양의 밤》 1부를 만들 때 인물·소품이 컷마다 흔들리지 않게 잡아 둔 폴더입니다.
+클로드 코드가 이 저장소를 열면 `.claude/skills/`의 스킬 4종을 그대로 씁니다.
+
+| 경로 | 내용 |
+|---|---|
+| `taeyang-night/script-ep01.md` | 1부 S#1~S#9 대사 포함 대본 |
+| `taeyang-night/characters/` | 캐릭터 앵커 8명 (검증 VALID 8/8, 골든 스틸은 미승인) |
+| `taeyang-night/bible/` | 캐릭터 바이블 — `characters.json`, `report.html`, 시트 20장 |
+| `taeyang-night/PROMPT-CARDS.md` | 인물별 복사용 프롬프트 카드 |
+| `taeyang-night/google-flow/` | Flow 세그먼트 스크립트(S#1, 검증 통과) · MCP 설정 템플릿 · 로그인 전 단계 안내 |
+| `.claude/skills/` | character-anchor · character-bible · google-flow-scripting · style-consistency(프로젝트판) |
+
+- 시작 문서: [`taeyang-night/README.md`](taeyang-night/README.md)
+- 절대 규칙: 여주인공은 **이루나**(한서린 아님), 태양은 **비숑 프리제**(고양이 아님).
+- `style-consistency-ai` 원문(PolyForm NC 1.0.0)은 상업 이용이 막혀 있어 커밋하지 않았습니다.
+  로컬 설치 스크립트만 두었습니다: `.claude/skills/style-consistency/install-upstream.sh`.
+
+## 8. 진행 현황
 
 | 채널 | 최신 회차 | 다음 차례 |
 |---|---|---|

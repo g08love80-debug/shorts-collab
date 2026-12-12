@@ -1,0 +1,43 @@
+# character-anchor 검증 로그 (2026-12-12 12:59 KST)
+# 실행: python3 .claude/skills/character-anchor/scripts/validate_character_anchor.py taeyang-night/characters/<id>
+
+## gu-minjae
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## jung-bora
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## jung-yuhwan
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## kang-hyun
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## lee-runa
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## park-youngsoo
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## taeyang-bichon
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+
+## taeyang-human
+VALID
+WARNING: golden references incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+WARNING: references/index.json active approved golden refs incomplete: front-closeup, full-body-face-visible, left-closeup, right-closeup
+

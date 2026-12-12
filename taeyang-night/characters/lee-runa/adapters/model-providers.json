@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.1.0",
+  "default_llm": "claude-code",
+  "default_vision_reviewer": "claude-vision",
+  "default_image_generator": "codex-image",
+  "providers": [
+    {
+      "provider_id": "codex-image",
+      "adapter_type": "image_generator",
+      "interface": "codex_builtin",
+      "enabled": true,
+      "default": true,
+      "input_contract": {
+        "prompt": "string",
+        "reference_images": "array?",
+        "size": "string?",
+        "quality": "string?"
+      },
+      "output_contract": {
+        "image_path": "string",
+        "metadata": "object"
+      },
+      "safety_notes": [
+        "스킬 v1.1 계약상 기본값. 이 프로젝트에서는 실제 생성에 쓰지 않는다."
+      ]
+    },
+    {
+      "provider_id": "google-flow-veo",
+      "adapter_type": "video_generator",
+      "interface": "google_flow_mcp",
+      "enabled": false,
+      "default": false,
+      "notes": "google-flow-mcp 경유. 사용자 Google Flow 로그인·크레딧 필요(자동 인증 보류)."
+    },
+    {
+      "provider_id": "muse-app",
+      "adapter_type": "video_generator",
+      "interface": "subphone_app",
+      "enabled": true,
+      "default": false,
+      "notes": "서브폰 Muse 앱. 1부 S#1·S#2 생성에 실제 사용."
+    },
+    {
+      "provider_id": "seedance-2.5",
+      "adapter_type": "video_generator",
+      "interface": "fal_or_replicate",
+      "enabled": false,
+      "default": false,
+      "notes": "character-bible의 6필드 프롬프트 타깃. 유료 호출은 사용자 확인 후에만."
+    }
+  ],
+  "privacy_mode": {
+    "prefer_local_for_biometrics": true,
+    "allow_remote_generation": null
+  }
+}

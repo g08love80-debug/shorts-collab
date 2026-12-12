@@ -1,0 +1,26 @@
+# character-bible 파이프라인 실행 로그 (2026-12-12 12:59 KST)
+# node v22.20.0 (Deno 대신 Node로 실행, 스킬 문서 허용 범위)
+
+## 0. 오프라인 테스트 스위트 (스킬이 요구하는 사전 조건)
+$ cd .claude/skills/character-bible && node scripts/test.ts
+ok 101 assertions
+
+## 1. chunk
+$ node .claude/skills/character-bible/scripts/chunk.ts taeyang-night/script-ep01.md --out taeyang-night/bible
+{"ok":true,"mode":"windows","chunks":1,"out":"taeyang-night/bible/chunks.json"}
+
+## 2. roster 검증
+$ node .claude/skills/character-bible/scripts/validate.ts --rosters taeyang-night/bible/rosters/c001.json
+{"ok":true}
+
+## 3. merge
+$ node .claude/skills/character-bible/scripts/merge.ts taeyang-night/bible/rosters --out taeyang-night/bible
+{"ok":true,"entities":8,"ambiguities":0,"out":"taeyang-night/bible/merged.json"}
+
+## 4. characters.json 검증
+$ node .claude/skills/character-bible/scripts/validate.ts taeyang-night/bible/characters.json
+{"ok":true}
+
+## 5. render (report.html + sheets)
+$ node .claude/skills/character-bible/scripts/render.ts taeyang-night/bible/characters.json --out taeyang-night/bible
+{"ok":true,"report":"taeyang-night/bible/report.html","sheets":20}
