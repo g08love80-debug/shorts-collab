@@ -97,7 +97,7 @@ S#1: the kitchen mid-prep — a sheet pan of vegetables, a scored roast, two apr
 
 ## 4-Part Reference Set Prompts (for Instinct)
 
-> Lock the fixed values first, then send all four sets in one request. Do not add props that were not asked for (extra plants, wall art, dish racks, wine bottles).
+> Lock the fixed values first, then send all four sets in one request. Do not add props that were not asked for (extra plants, wall art, dish racks, wine bottles). Deliver at native resolution, JPEG 95, in a **single zip under 25MB** (split into two if it goes over).
 
 ### Shared LOCK (identical in every cut)
 
@@ -181,6 +181,7 @@ S#1: the kitchen mid-prep — a sheet pan of vegetables, a scored roast, two apr
 - The source is cited by URL only. No real names, handles, contacts, addresses or identifying details of the original poster were used; names, the kitchen, the rate card, the printed schedule and the dialogue are dramatized. **Reader replies on the source thread were behind the login wall and none could be read, so no comment is quoted** and the CTA is built from the post's own facts.
 - Images and voices were generated with AI.
 - **SEO keyword set (same words on every platform)**: YouTube title/description and TikTok caption/on-screen text all carry `#shorts`, `AITA`, `in laws`, `stay at home wife`, `unpaid labor`, `family dinner`, `reddit stories`, `marriage`. X post quotes the same line + the source link. (2026 platform rules: hook inside the first 2 seconds, pattern interrupt at 3–5 seconds, fixed A vs B card on the last 2 seconds; vary upload time, wording and hashtags between episodes.)
+- **X (@BickerKissRep)**: no commenting on other people's posts for now, own posts only. No `BREAKING 🚨`, no profanity, no NSFW, no copy-paste spam wording.
 
 ## GPT follow-ups
 
